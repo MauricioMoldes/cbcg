@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Curated Breast Cancer Genes</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <link rel="shortcut icon" href="figures/CBCG_logo.png">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <script src="src/jquery.table2excel.js"></script>
+</head>
+<body style="padding-top: 65px; padding-bottom: 65px">
+
+<nav class="navbar navbar-default navbar-fixed-top">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" style="padding: 0px;" href="index.html">
+        <img src="figures/CBCG_logo.png" alt="Curated Breast Cancer Genes" style="height: 100%; padding: 0px; padding-left: 25px; padding-right: 15px; width: auto;"></a>
+    </div>
+    <ul class="nav navbar-nav">
+      <li><a href="genes.html">Gene List</a></li>
+      <li><a href="causal.html">Causal Genes</a></li>
+      <li class="active"><a href="#">Figures</a></li>
+      <li><a href="submit.html">Submit New Genes</a></li>
+      <li><a href="about.html">About us</a></li>
+      <li><a href="version.html">Version history</a></li>
+    </ul>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="page-header">
+    <h2>Figures from the publication</h2>
+  </div>
+  <div class="row" style="margin-bottom:50px;">
+    <figure>
+      <img src="figures/Fig1.png" class="img" alt="Figure 1" width="50%">
+      <figcaption>
+        <b>Fig. 1</b> Flow chart outlining multiple steps involved in the database design such as literature search, data extraction, data annotation and data harmonization.
+      </figcaption>
+    </figure>
+  </div>
+  <div class="row" style="margin-bottom:50px;">
+    <figure>
+      <img src="figures/Fig2.png" class="img" alt="Figure 2" width="60%">
+      <figcaption>
+        <b>Fig. 2</b> (A) Pie chart outlining the distribution of 652 breast cancer associated loci across the genome. (B) Pie chart outlining the distribution of variants that either predisposes to breast cancer (Disease; OR >1) or confer protection against breast cancer (Protective; OR <1).
+      </figcaption>
+    </figure>
+  </div>
+  <div class="row" style="margin-bottom:50px;">
+    <figure>
+      <img src="figures/Fig3.png" class="img" alt="Figure 3" width="100%">
+      <figcaption>
+        <b>Fig. 3</b> Chromosomal ideogram illustrating the distribution of 652 breast cancer associated loci across the chromosomes. Chromosomal ideogram was constructed using PhenoGram software tool with each dot representing one gene or variant.
+      </figcaption>
+    </figure>
+  </div>
+  <div class="row" style="margin-bottom:50px;">
+    <figure>
+      <img src="figures/Fig4.png" class="img" alt="Figure 4" width="80%">
+      <figcaption>
+        <b>Fig. 4</b> (A) Scatter plot illustrating the number of breast cancer associated loci relative to its length for every chromosome. The chromosomal length for each chromosome was retrieved from Ensembl under Chromosome Statistics. (B) Scatter plot illustrating the number of breast cancer associated loci relative to the total number of genes present in each chromosome. The total number of genes for each chromosome was calculated using Ensembl (Chromosome Statistics) by adding the number of coding genes, non-coding genes and pseudogenes. The thick continuous line depicts the trendline for the number of breast cancer associated loci present in each chromosome compared to its length (A) or the total number of genes present in that chromosome (B). (A & B) The thin dotted line is an imaginary trendline to illustrate a perfect positive correlation.
+      </figcaption>
+    </figure>
+  </div>
+  <div class="row" style="margin-bottom:50px;">
+    <figure>
+      <img src="figures/Fig5.png" class="img" alt="Figure 5" width="50%">
+      <figcaption>
+        <b>Fig. 5</b> Flow chart outlining the different criteria used to annotate and collate the rare-monogenic variant containing breast cancer genes. Out of the 459 breast cancer genes, our manual curation effort has identified 39 genes to contain disease causing monogenic variants.
+      </figcaption>
+    </figure>
+  </div>
+  <div class="row" style="margin-bottom:50px;">
+    <figure>
+      <img src="figures/Fig6.png" class="img" alt="Figure 6" width="80%">
+      <figcaption>
+        <b>Fig. 6</b> Protein network analysis performed in the 459 breast cancer genes, revealed a major cluster enriched among the DNA repair pathways. Rare-monogenic variant containing breast cancer genes (red dots) were mainly present within this cluster. The protein-protein interaction network was constructed using STRING database and graphically adjusted in Cytoscape.
+      </figcaption>
+    </figure>
+  </div>
+</div>
+</body>
+
+<div class="footer navbar-fixed-bottom" style="background-color: #f8f8f8; padding-top: 12px; padding-bottom: 2px; border: 1px solid; border-color: #e7e7e7;">
+  <div class="container">
+    <p style="text-align: center"><a style="color:#777777" href="https://link.springer.com/article/10.1007%2Fs10549-021-06441-y">
+      <i>CBCG: A catalog of curated breast cancer genes, Breast Cancer Research and Treatment (2021)</i>
+  </a></p>
+  </div>
+</div>
+
+</html>
